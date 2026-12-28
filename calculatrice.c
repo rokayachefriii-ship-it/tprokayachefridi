@@ -10,12 +10,9 @@ printf(" a*b %f",a*b);
 printf("a+b %f",a+b);
 printf("a-b %f",a-b);
 if(b==0){
-    printf("impossible ");
+    printf("impossible de calculer a/b");
 }else{
     printf("a/b %f",a/b);
 }
-
-
-
 
 }
